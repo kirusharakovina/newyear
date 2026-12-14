@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}</style>
+<title>С Новым годом, 2027</title>
+<meta name="claude:search" content="Новогодняя открытка с контактами трёх друзей: Артёма, Кирилла и Демида. Снег, гирлянда, ёлка и ссылки на Telegram.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@400;700;800&display=swap">
+<style>
+/* одна колонка: гирлянда, ёлка, поздравление, три контакта. Всегда зимняя ночь */
+:root{--night:#0c1838;--deep:#1b2f63;--snow:#f5f8ff;--mute:#b9c6e8;--gold:#ffd166;color-scheme:dark}
+body{background:var(--night);color:var(--snow);font-family:Nunito,system-ui,sans-serif;font-size:16px}
+.wrap{position:relative;z-index:1;max-width:460px;margin:0 auto;padding-block:8px 32px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));text-align:center}
+body::after{content:"";position:fixed;inset:0;background:radial-gradient(120% 70% at 50% 0,var(--deep),transparent 70%);pointer-events:none}
+.garland{display:flex;justify-content:space-between;border-top:2px solid #4a5d8f;padding-top:0}
+.garland i{width:11px;height:17px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--b);box-shadow:0 0 14px 3px var(--b);margin-top:var(--y);animation:blink 1.8s var(--d) ease-in-out infinite}
+@keyframes blink{50%{opacity:.35;box-shadow:0 0 3px var(--b)}}
+.tree{width:150px;margin:28px auto 0;display:block}
+h1{font:400 clamp(2.6rem,13vw,3.8rem)/1.05 Lobster,cursive;margin:14px 0 8px;color:var(--gold);text-wrap:balance}
+.lead{color:var(--mute);margin:0 0 24px;line-height:1.5}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:14px;text-align:left}
+.card{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:16px}
+.ball{position:relative;flex:none;width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff,var(--c) 40%,color-mix(in srgb,var(--c) 45%,#0c1838))}
+.ball::before{content:"";position:absolute;left:15px;top:-7px;width:12px;height:9px;border-radius:3px;background:var(--gold)}
+.who{min-width:0}
+h2{margin:0;font-size:1.3rem}
+.who p{margin:0 0 6px;color:var(--mute);font-size:.92rem}
+a{color:var(--c);font-size:.86rem;font-weight:800;overflow-wrap:anywhere;text-underline-offset:3px;display:inline-block;padding:4px 0}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+footer{margin-top:26px;font:400 1.4rem Lobster,cursive;color:var(--gold)}
+.flake{position:fixed;top:-12px;border-radius:50%;background:#fff;pointer-events:none;animation:fall linear infinite;z-index:2}
+@keyframes fall{to{transform:translate(30px,105vh)}}
+@media (prefers-reduced-motion:reduce){.garland i{animation:none}.flake{display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="garland" aria-hidden="true"><i style="--d:0.0s;--b:#ff5d6c;--y:0px"></i><i style="--d:0.45s;--b:#ffd166;--y:9px"></i><i style="--d:0.9s;--b:#6fe3a1;--y:14px"></i><i style="--d:1.35s;--b:#6cc6ff;--y:9px"></i><i style="--d:0.0s;--b:#ff5d6c;--y:0px"></i><i style="--d:0.45s;--b:#ffd166;--y:9px"></i><i style="--d:0.9s;--b:#6fe3a1;--y:14px"></i><i style="--d:1.35s;--b:#6cc6ff;--y:9px"></i><i style="--d:0.0s;--b:#ff5d6c;--y:0px"></i><i style="--d:0.45s;--b:#ffd166;--y:9px"></i><i style="--d:0.9s;--b:#6fe3a1;--y:14px"></i><i style="--d:1.35s;--b:#6cc6ff;--y:9px"></i><i style="--d:0.0s;--b:#ff5d6c;--y:0px"></i><i style="--d:0.45s;--b:#ffd166;--y:9px"></i></div>
+<svg class="tree" viewBox="0 0 160 190" aria-hidden="true">
+<rect x="70" y="160" width="20" height="24" rx="3" fill="#7a4a2b"/>
+<path d="M80 26 122 82H38Z" fill="#2f9e68"/><path d="M80 56 136 126H24Z" fill="#258a59"/><path d="M80 92 150 166H10Z" fill="#1c754b"/>
+<path d="M80 6l6 13 14 1-11 9 4 14-13-8-13 8 4-14-11-9 14-1z" fill="#ffd166"/>
+<g fill="#ff5d6c"><circle cx="66" cy="70" r="6"/><circle cx="98" cy="112" r="6"/><circle cx="46" cy="150" r="6"/></g>
+<g fill="#ffd166"><circle cx="94" cy="72" r="5"/><circle cx="56" cy="112" r="5"/><circle cx="112" cy="150" r="5"/></g>
+<g fill="#6cc6ff"><circle cx="78" cy="100" r="5"/><circle cx="82" cy="142" r="6"/></g></svg>
+<h1>С Новым 2027 годом!</h1>
+<p class="lead">Три героя встречают праздник вместе.<br>Вот как нас найти:</p>
+<ul><li class="card" style="--c:#9fe3ff">
+<span class="ball" aria-hidden="true"></span>
+<div class="who"><h2>Артём</h2><p>Аанг · «Аватар»</p>
+<a href="https://t.me/artx27" target="_blank" rel="noopener">@artx27</a></div></li><li class="card" style="--c:#c9b6ff">
+<span class="ball" aria-hidden="true"></span>
+<div class="who"><h2>Кирилл</h2><p>Саске Учиха · «Наруто»</p>
+<a href="https://t.me/kirusharakovina" target="_blank" rel="noopener">@kirusharakovina</a></div></li><li class="card" style="--c:#a6f2c4">
+<span class="ball" aria-hidden="true"></span>
+<div class="who"><h2>Демид</h2><p>Исаги Ёичи · «Blue Lock»</p>
+<a href="https://t.me/throwawaytheseuselessemotions" target="_blank" rel="noopener">@throwawaytheseuselessemotions</a></div></li></ul>
+<footer>Тепла, удачи и сданных сессий!</footer>
+</main>
+<script>
+for(let i=0;i<45;i++){const f=document.createElement('span');f.className='flake';f.setAttribute('aria-hidden','true');const s=2+Math.random()*4;
+f.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;opacity:${.35+Math.random()*.5};animation-duration:${7+Math.random()*9}s;animation-delay:-${Math.random()*16}s`;document.body.appendChild(f)}
+</script>
+</body>
+</html>
